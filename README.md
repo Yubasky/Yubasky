@@ -1,50 +1,86 @@
 <div align="center">
 
-# Hi there, I'm Bayu Prayoga 👋
+  <!-- CUSTOM ANIMATED HERO BANNER -->
+  <img src="./assets/hero-banner.svg" alt="Bayu Prayoga - Front-End Developer & System Analyst" width="100%" />
 
-**Front-End Developer** · **System Analyst** · **Mahasiswa**
+  <br/>
 
-> *"Code is complicated, but we'll understand it if we study it... But it's not just about code."*
+  <!-- MINIMAL TYPING SVG -->
+  <a href="https://github.com/Yubasky">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=3400&pause=1100&color=E2E8F0&center=true&vCenter=true&multiline=false&width=760&lines=%2F%2F+Welcome+to+Yubasky%27s+Workspace...;Front-End+Developer+%C2%B7+System+Analyst+%C2%B7+Mahasiswa;Building+with+CodeIgniter+4+%C2%B7+Learning+Laravel;Code+is+complicated%2C+but+we%27ll+understand+it+if+we+study+it..." alt="Typing SVG" />
+  </a>
+
+  <br/>
+
+  <!-- MINIMAL STATUS & ROLE TAGS -->
+  <img src="https://img.shields.io/badge/ROLE-FRONT--END_DEV-111827?style=for-the-badge&labelColor=07090e" alt="Front-End Developer" />
+  <img src="https://img.shields.io/badge/FOCUS-SYSTEM_ANALYST-111827?style=for-the-badge&labelColor=07090e" alt="System Analyst" />
+  <img src="https://img.shields.io/badge/STATUS-MAHASISWA-0284c7?style=for-the-badge&labelColor=07090e" alt="Mahasiswa" />
 
 </div>
 
----
+<br/>
 
-### 🧑‍💻 About Me
+<div align="center">
+  <img src="./assets/divider.svg" alt="divider" width="100%" />
+</div>
 
-Halo! Saya **Bayu**, seorang mahasiswa yang fokus di bidang **Front-End Development** dan **System Analysis**.  
-Saat ini saya aktif membangun web dengan **CodeIgniter 4**, sambil terus mendalami **Laravel** serta memperluas pemahaman di sisi analisis sistem dan database.
+<br/>
 
-- 🎓 **Status:** Mahasiswa
-- 🎯 **Focus:** Front-End Development & System Analysis
-- 🌱 **Currently Learning:** Laravel & deeper database design
-- 💡 **Mindset:** Clean UI, clear system flow, and continuous learning
+<!-- ======================================================================= -->
+<!-- ABOUT & TECH STACK                                                      -->
+<!-- ======================================================================= -->
 
----
+<div align="center">
 
-### 🛠️ Tech Stack
+### `// ABOUT ME`
 
-**Core & Web**  
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+Halo! Saya **Bayu Prayoga** — mahasiswa yang fokus di **Front-End Development** & **System Analysis**.  
+Saat ini aktif membangun web dengan **CodeIgniter 4**, sambil mendalami **Laravel** serta memperluas pemahaman di sisi analisis sistem & database.
 
-**Frameworks**  
-![CodeIgniter 4](https://img.shields.io/badge/CodeIgniter%204-EF4223?style=flat-square&logo=codeigniter&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel%20(Learning)-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+<br/>
 
-**Databases** *(Basic)*  
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+### `// TECH STACK`
 
----
+**Web & Core**  
+![HTML5](https://img.shields.io/badge/HTML5-111827?style=for-the-badge&logo=html5&logoColor=E34F26)
+![CSS3](https://img.shields.io/badge/CSS3-111827?style=for-the-badge&logo=css3&logoColor=1572B6)
+![JavaScript](https://img.shields.io/badge/JavaScript-111827?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![PHP](https://img.shields.io/badge/PHP-111827?style=for-the-badge&logo=php&logoColor=777BB4)
 
-### 📫 Connect with Me
+**Frameworks & Databases** *(Basic SQL)*  
+![CodeIgniter 4](https://img.shields.io/badge/CodeIgniter_4-111827?style=for-the-badge&logo=codeigniter&logoColor=EF4223)
+![Laravel](https://img.shields.io/badge/Laravel_(Learning)-111827?style=for-the-badge&logo=laravel&logoColor=FF2D20)
+![MySQL](https://img.shields.io/badge/MySQL-111827?style=for-the-badge&logo=mysql&logoColor=4479A1)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-111827?style=for-the-badge&logo=postgresql&logoColor=4169E1)
 
-[![GitHub](https://img.shields.io/badge/GitHub-Yubasky-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Yubasky)
+<br/>
 
-<!-- Tambahkan link lain di sini nanti kalau sudah siap, misalnya LinkedIn atau Email:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Bayu%20Prayoga-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/username-kamu)
+### `// CONNECT`
+
+[![GitHub](https://img.shields.io/badge/GitHub-@Yubasky-111827?style=for-the-badge&logo=github&logoColor=E2E8F0)](https://github.com/Yubasky)
+
+<!-- Buka komentar di bawah ini nanti kalau akun LinkedIn-mu sudah siap:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Bayu_Prayoga-111827?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://linkedin.com/in/username-kamu)
 -->
 
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="./assets/divider.svg" alt="divider" width="100%" />
+</div>
+
+<!-- ======================================================================= -->
+<!-- MINIMAL FOOTER                                                          -->
+<!-- ======================================================================= -->
+
+<div align="center">
+  <br/>
+  <blockquote>
+    <p><i>"Code is complicated, but we'll understand it if we study it... But it's not just about code."</i></p>
+    <sub>— <b>@Yubasky</b> · Bayu Prayoga · Front-End &amp; System Analysis · EOF</sub>
+  </blockquote>
+  <br/>
+</div>
