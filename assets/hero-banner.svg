@@ -1,33 +1,53 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 320" width="100%" height="100%">
   <defs>
-    <!-- Deep Obsidian Night Gradient -->
+    <!-- Deep Plum-Obsidian Night Sky -->
     <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#07090e" />
-      <stop offset="55%" stop-color="#0c111c" />
-      <stop offset="100%" stop-color="#131b2b" />
+      <stop offset="0%" stop-color="#07060a" />
+      <stop offset="55%" stop-color="#110c14" />
+      <stop offset="100%" stop-color="#1c1018" />
     </linearGradient>
 
-    <!-- Subtle Cyan Ambient Glow -->
-    <radialGradient id="cyanHalo" cx="78%" cy="48%" r="40%">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.20" />
-      <stop offset="45%" stop-color="#0284c7" stop-opacity="0.08" />
-      <stop offset="100%" stop-color="#0c111c" stop-opacity="0" />
+    <!-- Hu Tao Crimson Pyro Halo -->
+    <radialGradient id="pyroHalo" cx="79%" cy="50%" r="38%">
+      <stop offset="0%" stop-color="#e11d48" stop-opacity="0.28" />
+      <stop offset="45%" stop-color="#9f1239" stop-opacity="0.11" />
+      <stop offset="100%" stop-color="#110c14" stop-opacity="0" />
     </radialGradient>
 
-    <!-- Secondary Emerald Glow -->
-    <radialGradient id="tealHalo" cx="22%" cy="85%" r="32%">
-      <stop offset="0%" stop-color="#34d399" stop-opacity="0.08" />
-      <stop offset="100%" stop-color="#0c111c" stop-opacity="0" />
+    <!-- Subtle Warm Lantern Gold Accent -->
+    <radialGradient id="goldHalo" cx="84%" cy="62%" r="22%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#110c14" stop-opacity="0" />
     </radialGradient>
 
-    <!-- Architectural Grid Pattern -->
-    <pattern id="sysGrid" width="32" height="32" patternUnits="userSpaceOnUse">
-      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#ffffff" stroke-opacity="0.025" stroke-width="1" />
+    <!-- Boo Tao Ghost Body Gradient -->
+    <radialGradient id="ghostFill" cx="45%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="70%" stop-color="#f4f4f5" />
+      <stop offset="100%" stop-color="#d4d4d8" />
+    </radialGradient>
+
+    <!-- Butterfly Wing Gradient -->
+    <linearGradient id="butterflyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fb7185" />
+      <stop offset="50%" stop-color="#e11d48" />
+      <stop offset="100%" stop-color="#f59e0b" />
+    </linearGradient>
+
+    <!-- Subtle Japanese Lattice / Manga Grid -->
+    <pattern id="shojiGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#ffffff" stroke-opacity="0.024" stroke-width="1" />
     </pattern>
 
-    <!-- Soft Cyan Glow Filter -->
-    <filter id="softCyanGlow" x="-40%" y="-40%" width="180%" height="180%">
-      <feGaussianBlur stdDeviation="3.5" result="blur" />
+    <!-- Soft Crimson Glow -->
+    <filter id="crimsonGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+
+    <!-- Soft Ghost Glow -->
+    <filter id="ghostGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="6" result="blur" />
       <feComposite in="SourceGraphic" in2="blur" operator="over" />
     </filter>
 
@@ -37,192 +57,209 @@
   </defs>
 
   <style>
-    .eyebrow {
-      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+    .jp-eyebrow {
+      font-family: 'Segoe UI', 'Hiragino Sans', 'Noto Sans JP', sans-serif;
       font-weight: 600;
       font-size: 12px;
-      fill: #38bdf8;
+      fill: #fb7185;
       letter-spacing: 2.8px;
     }
     .hero-name {
       font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
       font-weight: 800;
       font-size: 46px;
-      fill: #f4f4f5;
+      fill: #fafafa;
       letter-spacing: 3.5px;
     }
     .hero-sub {
       font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
       font-weight: 500;
       font-size: 14.5px;
-      fill: #94a3b8;
+      fill: #a1a1aa;
       letter-spacing: 0.6px;
     }
     .hud-mono {
       font-family: 'Courier New', Consolas, monospace;
       font-weight: 600;
       font-size: 11px;
-      fill: #64748b;
-      letter-spacing: 1.6px;
-    }
-    .hud-cyan {
-      font-family: 'Courier New', Consolas, monospace;
-      font-weight: 700;
-      font-size: 11px;
-      fill: #38bdf8;
-      letter-spacing: 1.4px;
+      fill: #71717a;
+      letter-spacing: 1.5px;
     }
     .pill-text {
       font-family: 'Courier New', Consolas, monospace;
       font-weight: 700;
       font-size: 10.5px;
-      fill: #e2e8f0;
+      fill: #f4f4f5;
       letter-spacing: 1.1px;
     }
-    .node-label {
-      font-family: 'Courier New', Consolas, monospace;
+    .jp-seal {
+      font-family: 'Hiragino Mincho ProN', 'Yu Mincho', 'Noto Serif JP', serif;
       font-weight: 700;
-      font-size: 9.5px;
-      fill: #94a3b8;
-      letter-spacing: 1px;
+      font-size: 13px;
+      fill: #f43f5e;
     }
     @keyframes pulseDot {
       0%, 100% { opacity: 1; }
       50% { opacity: 0.25; }
     }
-    @keyframes floatCard {
-      0%, 100% { transform: translateY(0px); }
-      50% { transform: translateY(-6px); }
+    @keyframes floatGhost {
+      0%, 100% { transform: translateY(0px) rotate(-1deg); }
+      50% { transform: translateY(-9px) rotate(1.5deg); }
     }
-    @keyframes dashFlow {
-      to { stroke-dashoffset: -24; }
+    @keyframes floatButterfly {
+      0%, 100% { transform: translate(0px, 0px) rotate(-6deg); }
+      50% { transform: translate(6px, -8px) rotate(4deg); }
     }
-    @keyframes orbitSpin {
-      from { transform: rotate(0deg); }
-      to { transform: rotate(360deg); }
+    @keyframes petalDrift {
+      0% { transform: translate(0px, -10px) rotate(0deg); opacity: 0; }
+      20% { opacity: 0.85; }
+      80% { opacity: 0.7; }
+      100% { transform: translate(-45px, 75px) rotate(140deg); opacity: 0; }
     }
-    .beacon { animation: pulseDot 2.4s ease-in-out infinite; }
-    .beacon-delay { animation: pulseDot 3s ease-in-out infinite 1s; }
-    .float-ui { animation: floatCard 6s ease-in-out infinite; }
-    .flow-line {
-      stroke-dasharray: 4 4;
-      animation: dashFlow 2.2s linear infinite;
+    @keyframes emberRise {
+      0% { transform: translateY(0px); opacity: 0; }
+      30% { opacity: 0.85; }
+      100% { transform: translateY(-48px); opacity: 0; }
     }
-    .orbit {
-      transform-origin: 0px 0px;
-      animation: orbitSpin 36s linear infinite;
-    }
+    .beacon { animation: pulseDot 2.3s ease-in-out infinite; }
+    .ghost-anim { animation: floatGhost 4.2s ease-in-out infinite; }
+    .butterfly-anim { animation: floatButterfly 3.6s ease-in-out infinite; }
+    .petal-1 { animation: petalDrift 6.5s ease-in-out infinite; }
+    .petal-2 { animation: petalDrift 8s ease-in-out infinite 2.2s; }
+    .ember-1 { animation: emberRise 3.8s ease-out infinite; }
+    .ember-2 { animation: emberRise 4.6s ease-out infinite 1.4s; }
+    .ember-3 { animation: emberRise 4.1s ease-out infinite 2.6s; }
   </style>
 
   <!-- Clipped Banner Content -->
   <g clip-path="url(#bannerClip)">
-    <!-- Background & Grid -->
+    <!-- Background, Shoji Grid & Pyro Halos -->
     <rect x="0" y="0" width="1100" height="320" fill="url(#bgGrad)" />
-    <rect x="0" y="0" width="1100" height="320" fill="url(#sysGrid)" />
-    <rect x="0" y="0" width="1100" height="320" fill="url(#cyanHalo)" />
-    <rect x="0" y="0" width="1100" height="320" fill="url(#tealHalo)" />
+    <rect x="0" y="0" width="1100" height="320" fill="url(#shojiGrid)" />
+    <rect x="0" y="0" width="1100" height="320" fill="url(#pyroHalo)" />
+    <rect x="0" y="0" width="1100" height="320" fill="url(#goldHalo)" />
 
-    <!-- Diagonal Accent Hairlines -->
+    <!-- Diagonal Manga Accent Hairlines -->
     <line x1="600" y1="0" x2="535" y2="320" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1" />
-    <line x1="608" y1="0" x2="543" y2="320" stroke="#38bdf8" stroke-opacity="0.16" stroke-width="1" />
+    <line x1="608" y1="0" x2="543" y2="320" stroke="#e11d48" stroke-opacity="0.22" stroke-width="1" />
 
-    <!-- Right Side: System Architecture & Front-End UI Visual -->
-    <g transform="translate(835, 160)">
-      <!-- Subtle Orbital System Rings -->
-      <circle class="orbit" cx="0" cy="0" r="112" fill="none" stroke="#38bdf8" stroke-width="0.8" stroke-opacity="0.22" stroke-dasharray="6 8" />
-      <circle cx="0" cy="0" r="84" fill="none" stroke="#94a3b8" stroke-width="0.6" stroke-opacity="0.14" />
+    <!-- Right Side: Hu Tao Motif (Crimson Halo + Boo Tao + Spirit Butterfly + Plum Blossoms) -->
+    <g transform="translate(855, 165)">
+      <!-- Ceremonial Crimson Moon / Torii Ring -->
+      <circle cx="0" cy="0" r="102" fill="none" stroke="#e11d48" stroke-width="1" stroke-opacity="0.32" stroke-dasharray="7 6" />
+      <circle cx="0" cy="0" r="82" fill="none" stroke="#fbbf24" stroke-width="0.7" stroke-opacity="0.22" />
+      <circle cx="0" cy="0" r="64" fill="#e11d48" fill-opacity="0.06" />
 
-      <!-- System Flow Connectors -->
-      <path class="flow-line" d="M -125 -52 L -55 -20" stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.55" fill="none" />
-      <path class="flow-line" d="M 55 -20 L 125 -48" stroke="#34d399" stroke-width="1.2" stroke-opacity="0.55" fill="none" />
-      <path class="flow-line" d="M 0 38 L 0 88" stroke="#38bdf8" stroke-width="1.2" stroke-opacity="0.45" fill="none" />
-
-      <!-- Floating UI Browser Card (Center) -->
-      <g class="float-ui">
-        <rect x="-78" y="-44" width="156" height="92" rx="8" fill="#0b101b" stroke="#283548" stroke-width="1.2" />
-        <!-- Window Top Bar -->
-        <rect x="-78" y="-44" width="156" height="20" rx="8" fill="#131c2e" />
-        <rect x="-78" y="-32" width="156" height="8" fill="#131c2e" />
-        <circle cx="-64" cy="-34" r="2.5" fill="#f43f5e" opacity="0.85" />
-        <circle cx="-54" cy="-34" r="2.5" fill="#f59e0b" opacity="0.85" />
-        <circle cx="-44" cy="-34" r="2.5" fill="#34d399" opacity="0.85" />
-        <text x="64" y="-31" text-anchor="end" class="hud-mono" style="font-size:8.5px;">UI.SYS</text>
-
-        <!-- Clean UI Wireframe / Code Lines Inside Card -->
-        <rect x="-64" y="-14" width="46" height="6" rx="2" fill="#38bdf8" opacity="0.75" />
-        <rect x="-12" y="-14" width="76" height="6" rx="2" fill="#1e293b" />
-        <rect x="-64" y="-2" width="128" height="20" rx="3" fill="#111927" stroke="#1e293b" stroke-width="0.8" />
-        <rect x="-56" y="5" width="38" height="4" rx="1.5" fill="#34d399" opacity="0.7" />
-        <rect x="-12" y="5" width="60" height="4" rx="1.5" fill="#475569" />
-
-        <rect x="-64" y="24" width="58" height="14" rx="3" fill="#111927" stroke="#1e293b" stroke-width="0.8" />
-        <rect x="2" y="24" width="62" height="14" rx="3" fill="#111927" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="0.8" />
+      <!-- Plum Blossom (Ume) Silhouette Top-Right -->
+      <g transform="translate(82, -74) scale(0.95)" opacity="0.88">
+        <circle cx="0" cy="-10" r="6" fill="#e11d48" />
+        <circle cx="9.5" cy="-3" r="6" fill="#e11d48" />
+        <circle cx="6" cy="8" r="6" fill="#e11d48" />
+        <circle cx="-6" cy="8" r="6" fill="#e11d48" />
+        <circle cx="-9.5" cy="-3" r="6" fill="#e11d48" />
+        <circle cx="0" cy="0" r="3.5" fill="#fbbf24" />
       </g>
 
-      <!-- Satellite System Nodes -->
-      <!-- Node 1: UI / Front-End -->
-      <g transform="translate(-138, -58)">
-        <rect x="-26" y="-12" width="52" height="24" rx="5" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.5" stroke-width="1" />
-        <text x="0" y="3" text-anchor="middle" class="node-label" style="fill:#38bdf8;">UI/UX</text>
+      <!-- Second Smaller Plum Blossom Bottom-Left -->
+      <g transform="translate(-88, 66) scale(0.65)" opacity="0.75">
+        <circle cx="0" cy="-10" r="6" fill="#fb7185" />
+        <circle cx="9.5" cy="-3" r="6" fill="#fb7185" />
+        <circle cx="6" cy="8" r="6" fill="#fb7185" />
+        <circle cx="-6" cy="8" r="6" fill="#fb7185" />
+        <circle cx="-9.5" cy="-3" r="6" fill="#fb7185" />
+        <circle cx="0" cy="0" r="3.5" fill="#fbbf24" />
       </g>
 
-      <!-- Node 2: System Analysis -->
-      <g transform="translate(138, -54)">
-        <rect x="-32" y="-12" width="64" height="24" rx="5" fill="#0f172a" stroke="#34d399" stroke-opacity="0.5" stroke-width="1" />
-        <text x="0" y="3" text-anchor="middle" class="node-label" style="fill:#34d399;">SYSTEM</text>
+      <!-- Drifting Plum Petals -->
+      <ellipse class="petal-1" cx="45" cy="-85" rx="4.5" ry="2.5" fill="#fb7185" />
+      <ellipse class="petal-2" cx="-35" cy="-95" rx="4" ry="2.2" fill="#e11d48" />
+
+      <!-- Boo Tao (Cute Floating Ghost) -->
+      <g class="ghost-anim" transform="translate(-10, -4)">
+        <!-- Ghost Aura -->
+        <ellipse cx="0" cy="6" rx="44" ry="48" fill="#ffffff" opacity="0.06" filter="url(#ghostGlow)" />
+        <!-- Ghost Body -->
+        <path d="M -34 10 C -36 -28, -20 -46, 0 -46 C 20 -46, 36 -28, 34 10 C 38 22, 46 28, 42 32 C 34 36, 26 28, 22 36 C 17 44, 9 36, 2 40 C -5 44, -12 35, -20 38 C -28 41, -36 32, -42 28 C -45 25, -36 18, -34 10 Z" fill="url(#ghostFill)" />
+        <!-- Little Stubby Arms -->
+        <ellipse cx="-34" cy="4" rx="9" ry="5.5" transform="rotate(-22 -34 4)" fill="#f4f4f5" />
+        <ellipse cx="34" cy="4" rx="9" ry="5.5" transform="rotate(22 34 4)" fill="#f4f4f5" />
+        <!-- Rosy Cheeks -->
+        <ellipse cx="-18" cy="2" rx="5.5" ry="3" fill="#fb7185" opacity="0.45" />
+        <ellipse cx="18" cy="2" rx="5.5" ry="3" fill="#fb7185" opacity="0.45" />
+        <!-- Expressive Eyes -->
+        <ellipse cx="-11" cy="-8" rx="4.2" ry="6.2" fill="#18181b" />
+        <ellipse cx="11" cy="-8" rx="4.2" ry="6.2" fill="#18181b" />
+        <!-- Eye Highlights -->
+        <circle cx="-12.5" cy="-10.5" r="1.5" fill="#ffffff" />
+        <circle cx="9.5" cy="-10.5" r="1.5" fill="#ffffff" />
+        <!-- Cute Playful Smile -->
+        <path d="M -5 1 Q 0 6 5 1" fill="none" stroke="#18181b" stroke-width="2" stroke-linecap="round" />
       </g>
 
-      <!-- Node 3: Database -->
-      <g transform="translate(0, 96)">
-        <rect x="-34" y="-12" width="68" height="24" rx="5" fill="#0f172a" stroke="#334155" stroke-width="1" />
-        <text x="0" y="3" text-anchor="middle" class="node-label">SQL · DB</text>
+      <!-- Hu Tao Spirit Butterfly (Paramita Papilio) -->
+      <g class="butterfly-anim" transform="translate(64, -24)">
+        <!-- Upper Wings -->
+        <path d="M 0 0 C -14 -18, -26 -10, -18 4 C -12 10, -4 6, 0 0 Z" fill="url(#butterflyGrad)" opacity="0.92" filter="url(#crimsonGlow)" />
+        <path d="M 0 0 C 14 -18, 26 -10, 18 4 C 12 10, 4 6, 0 0 Z" fill="url(#butterflyGrad)" opacity="0.92" filter="url(#crimsonGlow)" />
+        <!-- Lower Wings -->
+        <path d="M 0 2 C -12 6, -14 18, -5 16 C -1 14, 0 8, 0 2 Z" fill="#e11d48" opacity="0.85" />
+        <path d="M 0 2 C 12 6, 14 18, 5 16 C 1 14, 0 8, 0 2 Z" fill="#e11d48" opacity="0.85" />
+        <!-- Glowing Core -->
+        <ellipse cx="0" cy="3" rx="1.6" ry="7" fill="#fef3c7" />
       </g>
 
-      <!-- Pulsing Status Beacons -->
-      <circle class="beacon" cx="-55" cy="-20" r="3" fill="#38bdf8" filter="url(#softCyanGlow)" />
-      <circle class="beacon-delay" cx="55" cy="-20" r="3" fill="#34d399" filter="url(#softCyanGlow)" />
+      <!-- Rising Pyro Embers -->
+      <circle class="ember-1" cx="-64" cy="48" r="2.2" fill="#fbbf24" filter="url(#crimsonGlow)" />
+      <circle class="ember-2" cx="72" cy="54" r="2" fill="#f43f5e" filter="url(#crimsonGlow)" />
+      <circle class="ember-3" cx="22" cy="72" r="1.8" fill="#fb7185" />
+    </g>
+
+    <!-- Traditional Japanese Crimson Hanko Seal (胡桃) -->
+    <g transform="translate(1022, 246)">
+      <rect x="0" y="0" width="28" height="46" rx="3" fill="none" stroke="#e11d48" stroke-width="1.5" stroke-opacity="0.8" />
+      <text x="14" y="19" text-anchor="middle" class="jp-seal">胡</text>
+      <text x="14" y="37" text-anchor="middle" class="jp-seal">桃</text>
     </g>
 
     <!-- Top Telemetry Bar -->
     <g transform="translate(46, 36)">
-      <text x="0" y="0" class="hud-mono">YUBASKY // PERSONAL WORKSPACE</text>
+      <text x="0" y="0" class="hud-mono">YUBASKY // 往生堂 WORKSPACE</text>
     </g>
     <g transform="translate(1054, 36)">
-      <circle class="beacon" cx="-132" cy="-3.5" r="3" fill="#34d399" />
+      <circle class="beacon" cx="-132" cy="-3.5" r="3" fill="#f43f5e" filter="url(#crimsonGlow)" />
       <text x="0" y="0" text-anchor="end" class="hud-mono">SYS.STATUS :: ONLINE</text>
     </g>
 
-    <!-- Main Editorial Typography (Left Panel) -->
+    <!-- Main Editorial Anime Typography (Left Panel) -->
     <g transform="translate(46, 114)">
-      <text x="0" y="0" class="eyebrow">FRONT-END &amp; SYSTEM ANALYSIS // ARCHIVE</text>
+      <text x="0" y="0" class="jp-eyebrow">フロントエンド・システム分析 // HU TAO EDITION</text>
       <text x="0" y="56" class="hero-name">BAYU PRAYOGA</text>
 
-      <!-- Cyan Vertical Bar + Subtitle -->
-      <rect x="2" y="76" width="3" height="24" rx="1.5" fill="#38bdf8" />
+      <!-- Crimson Vertical Bar + Subtitle -->
+      <rect x="2" y="76" width="3" height="24" rx="1.5" fill="#e11d48" />
       <text x="16" y="93" class="hero-sub">Mahasiswa · Crafting interfaces &amp; mapping clear system flows.</text>
 
       <!-- Minimal HUD Role Pills -->
       <g transform="translate(0, 126)">
-        <rect x="0" y="0" width="98" height="26" rx="4" fill="#111827" stroke="#1e293b" stroke-width="1" />
+        <rect x="0" y="0" width="98" height="26" rx="4" fill="#140d16" stroke="#2e1d2f" stroke-width="1" />
         <text x="49" y="17" text-anchor="middle" class="pill-text">FRONT-END</text>
 
-        <rect x="108" y="0" width="132" height="26" rx="4" fill="#111827" stroke="#1e293b" stroke-width="1" />
+        <rect x="108" y="0" width="132" height="26" rx="4" fill="#140d16" stroke="#2e1d2f" stroke-width="1" />
         <text x="174" y="17" text-anchor="middle" class="pill-text">SYSTEM ANALYST</text>
 
-        <rect x="250" y="0" width="122" height="26" rx="4" fill="#111827" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1" />
+        <rect x="250" y="0" width="122" height="26" rx="4" fill="#140d16" stroke="#e11d48" stroke-opacity="0.6" stroke-width="1" />
         <text x="311" y="17" text-anchor="middle" class="pill-text">CI4 → LARAVEL</text>
 
-        <rect x="382" y="0" width="96" height="26" rx="4" fill="#111827" stroke="#34d399" stroke-opacity="0.55" stroke-width="1" />
+        <rect x="382" y="0" width="96" height="26" rx="4" fill="#140d16" stroke="#f59e0b" stroke-opacity="0.55" stroke-width="1" />
         <text x="430" y="17" text-anchor="middle" class="pill-text">MAHASISWA</text>
       </g>
     </g>
   </g>
 
-  <!-- Crisp Outer Frame & HUD Corner Brackets -->
-  <rect x="2" y="2" width="1096" height="316" rx="14" fill="none" stroke="#1e293b" stroke-width="1.5" />
-  <path d="M 16 32 L 16 16 L 32 16" stroke="#38bdf8" stroke-width="2" fill="none" stroke-linecap="square" />
-  <path d="M 1084 32 L 1084 16 L 1068 16" stroke="#475569" stroke-width="2" fill="none" stroke-linecap="square" />
-  <path d="M 16 288 L 16 304 L 32 304" stroke="#475569" stroke-width="2" fill="none" stroke-linecap="square" />
-  <path d="M 1084 288 L 1084 304 L 1068 304" stroke="#38bdf8" stroke-width="2" fill="none" stroke-linecap="square" />
+  <!-- Crisp Outer Frame & Manga Corner Brackets -->
+  <rect x="2" y="2" width="1096" height="316" rx="14" fill="none" stroke="#2a1b2b" stroke-width="1.5" />
+  <path d="M 16 32 L 16 16 L 32 16" stroke="#e11d48" stroke-width="2" fill="none" stroke-linecap="square" />
+  <path d="M 1084 32 L 1084 16 L 1068 16" stroke="#52525b" stroke-width="2" fill="none" stroke-linecap="square" />
+  <path d="M 16 288 L 16 304 L 32 304" stroke="#52525b" stroke-width="2" fill="none" stroke-linecap="square" />
+  <path d="M 1084 288 L 1084 304 L 1068 304" stroke="#e11d48" stroke-width="2" fill="none" stroke-linecap="square" />
 </svg>
-
