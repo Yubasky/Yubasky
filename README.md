@@ -54,6 +54,10 @@ Saat ini aktif membangun web dengan **CodeIgniter 4**, sambil mendalami **Larave
 ![MySQL](https://img.shields.io/badge/MySQL-140d16?style=for-the-badge&logo=mysql&logoColor=4479A1)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-140d16?style=for-the-badge&logo=postgresql&logoColor=4169E1)
 
+**Tools** *(Design & System Modeling)*  
+![Figma](https://img.shields.io/badge/Figma-140d16?style=for-the-badge&logo=figma&logoColor=F24E1E)
+![Draw.io](https://img.shields.io/badge/Draw.io-140d16?style=for-the-badge&logo=diagramsdotnet&logoColor=F08705)
+
 <br/>
 
 ### `// CONNECT · 連絡`
